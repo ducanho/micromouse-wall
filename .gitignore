@@ -1,0 +1,8 @@
+**/__pycache__/
+*.pyc
+**/.vscode/browse.vc.db
+**/.vscode/browse.vc.db-*
+**/.vscode/ipch/
+~$*.docx
+build/
+dist/
