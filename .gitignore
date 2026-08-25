@@ -6,3 +6,9 @@
 ~$*.docx
 build/
 dist/
+**/__pycache__/
+*.pyc
+**/.vscode/browse.vc.db
+**/.vscode/browse.vc.db-*
+**/.vscode/ipch/
+~$*.docx
